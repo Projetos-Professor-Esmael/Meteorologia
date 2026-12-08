@@ -1,186 +1,354 @@
 {
- "generated_at": "2026-12-07T22:47:02.561756+00:00",
+ "generated_at": "2026-12-08T10:52:01.840030+00:00",
  "items": [
   {
-   "title": "Next Weather: WBZ evening forecast for December 7, 2026",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUUJ1a1FDWkxOZEdfX1lyVjFmME9OQXc3aV9yaHlfeDNXNHBBa0l0X1Z3alBlbGQwNEVWdGt4RE9CeTdfek1sYXdBSm91YzNnNzZCSTIwdl9BdnhlSHZGb0FaMjN0R2hlUFdlVTVuVllIVk5IaXUwT3NnNUIzaTZpMDhuOTY3cThIYUN4TUNGWUtBV0xYelE?oc=5",
+   "title": "Previsão do tempo nas várias regiões da Paraíba nesta terça 08/12",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdngzems1bF9hc2M2ZV9RU3pheHFKZUFfQXp3SVEzOFRzekx4Q3NuREpNaFFsQXVYVW1fci1ObkxyWERIYUd2R3hQMWpXMXZ6Y25WaGVHRnJkVnJzSnIwY3dGbHlwcW9DQ1Q5dktkZ2hIMXg1bjJkV1lZaVdfRWdfYTZUS0ZZVE1kanlsQkY4cVRZQ2tzZWNpb0xZMGdLdVJ3VzNfZGphVzA1MFFjbUVGWTRhVlc?oc=5",
+   "source": "ParaibaOnline",
+   "published": "2026-12-08T10:30:45+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Novo ciclone e frente fria provocam temporais e chuva de mais de 90 mm; veja a previsão",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMVA5TC0yWTh2UWpXalNUUEJCU0dQUGVUVnJMYnEtSWF3dmM0R21rajRFdHBHYlc4VEN3Ukt6bm5GMHhFSHNrTDZJUnhoNlZpMUFQUjUtcWxkVWlNbTIxVVRfcG9wQ19FZGZ2SUVXVV9ScU5kaHB6d0RPcjVTY01qeUZjWXZjeG1BNHctR2Vvc055S2pmaURBU01MNEpqc1ZwVllENmdkT2JCMDE2VEtSTmdLVU1QejU3SnZhbVE3bDhLVEwtaHRoOFJiMS1qMkh4?oc=5",
+   "source": "Canal Rural",
+   "published": "2026-12-08T10:23:39+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão 5 dias",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42SG1NZDAzRS1iUW5UR3RsdXd1WndSLWpSMmlSeVF1LUdYMktCY2VNUXU4OTRuZzJVUEVDS3U4UHNSMjdNdlhqblA5Z3FqbGE2czVTTW54SnZtb3UwakxRZ3hjMGdqNHo5bFc1bldub01sZzVKZGxR?oc=5",
+   "source": "Epagri/Ciram",
+   "published": "2026-12-08T10:16:32+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo com sol e chuva nesta terça-feira em Poços de Caldas-MG",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWm5tRjNaMnJIeE54X0FjMzdYbzFDY25BajlidlViRGhJcFM1X2ZJbk9lUVRFTWgtdHhPV0pISGdMdnE0eHhtOFMtVkJqOFF5UUc1dEVrTmVCM2hBNnh5dmJpQUpPTHI1TXVJUWQ3UkdPVmV6OVBqV0tUR0lkX2pOajFYeWo1b3dMS0tGNzlkb3E3aU84NC1YS01xUQ?oc=5",
+   "source": "PocosCom",
+   "published": "2026-12-08T10:05:47+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo: onde chove nesta terça, 8/12",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LUHE0aThUcUdYcVk0ZkFVOWpqazNwN3lwSUJWRVFWMEpTOFVsbXhWN1pQVXpleHp1WUZYaDhPckllM2t6cU5KcjJlYVVWWFVpSlhqWHBsNjBLZ2U5QUFOR2NJZHo1VFNwQ09vWXJ3WThWU0F2?oc=5",
+   "source": "Real News",
+   "published": "2026-12-08T09:37:13+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Terça-feira será de chuva em MS, com trégua do sol e risco de temporais",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWU1RNHYwQmljVHlnOUc5bm5yNllOSEotclRnRVp0bHA0LUlCYnREQkxPVWRXSC1CajRaaDlnUW9PbGJkeEZIWTJhUThlTDNhMWEwQ0E2NzVmQldRczR1eEpJTFJQLTJmNlMzdlNLRjl3czFXdDJaVXIyd01fNURFcDNjWmpwZURYcFhfRHE5emFlU1BGRU1nTk10VTd1a2V4cTBESnZwUE1rU29mWmJzYmM3TzFUWXVBeFlF?oc=5",
+   "source": "Campo Grande News",
+   "published": "2026-12-08T09:10:00+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo indica temporais no Triângulo e Alto Paranaíba nesta terça",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbE5BRUlGNE0zSTJQNWZydDlpbHBTOFRpLUprSFNRYUZjcjZVVE5Va2JJUDI2aEItdXBnU1lCdjJwS0pWSXdXSW1jLTByb3hSRUpkM3BsQTNVcF83bmh4SmlDeFdnSG0wdjBLVjFOMHB4Ull4NlJkZXc2aTlab2RLeHZxU05pcGFQUUhhTV9IaXlYdE10RnJWRzNUa2k5Q2ZYQmpvdEZXWVlUengtRjJuTXJB?oc=5",
+   "source": "Paranaíba Mais",
+   "published": "2026-12-08T09:06:04+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo: terça-feira (8) terá nascer do sol às 4h49 e pôr do sol às 18h10",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU0Q1SWIxby1UcUVmRGNEWXhUTWFiNGJxbnFsc1BkV0dTazFrb0VvY2ZMU1o1ekdMdV95dzdGU2RBUExMXzZvWHlHRzFjcUF6eEdnYkh6LThLdFNxbjlQalMtLVByMnRJa0k1dExJWWcyUXh5ajhlT1pnWW1Pa1lQajA0Mno5NjBRdWpwZWlKbG9icGFDYnVXY1VoRUtIVktwU0huUnI3ekVXRGpvMGpOY2tzcWlySnNN?oc=5",
+   "source": "A Crítica de Campo Grande",
+   "published": "2026-12-08T09:00:00+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Clima: frente fria provoca chuva forte no Sudeste e calor retorna ao Sul",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ2h6U0hubVhPQURDZ3F6QWFiQ3FsQmY2SE1UcFFlRjVoWmxjMkFnbG9Gb0pYSnBqWWJYNWZnQkpEaE5iWTNjeFpLeUpEUDFGZ2pIOFppbXltV2FWSzVFZjBGYkwtWE5YMjJnOGU0M2VIbmUxXzRHZEFfUVM1TlZBYWU2alkzQ3lKT2lKZGJuQk5sYjc4cU14enNFQXo1M0VUUU54bS00dzA?oc=5",
+   "source": "Metrópoles",
+   "published": "2026-12-08T08:46:00+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Frente fria deve trazer temporais isolados para parte do país",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTzFxS2lxd1hNT0pPSWc4TExvc1cwSXpwUXJmUm0yUGtpRFpwNk9tZ2ZnRFRIbDgtUXBLZjRaclNlOVR0WXExdmVHOE11WUZ2MjJZWmdMLTBJQ0ZOWEVLeWlZTldFdmw1Q0tLaWxsOFBoQ1l0Wk1NMUEyS1kxdDNJVEtiMDFTQmVEbF9YYS1Ga3hyZlFiWFNJa2R5NW12aWVLdjZxVXNFXzZyTG1PYk1R?oc=5",
+   "source": "Canal Rural",
+   "published": "2026-12-08T08:05:00+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Chuva acima da média e temperaturas em 'gangorra': veja a previsão para dezembro no Vale do Paraíba e região",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPak42UVhFMHhTbVU4aW1IaEo5enpXbUFtek81cWM0ZHlvUHE0U3ZoX1FkWHVpRk1hcE5CRWlPSEV1SHpsQTBqaGZTUFFBTHgwNmQ3THNHV2ZvdlFFcmlpdVNNcWFEc2F0eERsbjFxSGhNeTlPMUVRRkZLZzE2bC1vYk9rVVUxd1VKaFVMRFF3ell6THZPTGlKak05dDhRMVdNUXBuczRJUmFKWE1KcVRTb2lTUnVZdF9SZGJ5TFFkdVE4SkhiNWZuLUF1UjJjMkZudnVJbVdRS3RiSVlhbk05WEhLQk9UR3YwMlRqYVZYcWVhSFFibzh5aWdqRXJGM294YVdvV29KRC3SAZcCQVVfeXFMUDIxSUNOcm1wcU9zQnBUTWI4VHBqd3dib2xJNWZCYWFxN0wzMVNURHVEUHl4RWV6LUxZc0dOZ1AxX1V4dVhXVDZmbk1WekVSVmZsNm9SUHFadVkwbmQ2R29nVnl0VjJxQk9JeFBOeUlBZ05BSFJxZmh3dnVwai1mdjJ3OExaek5MMXpBbkdwTm1BS2czdXZqVXp4WkI0d1pTdXJfLUdBVm9nQXV1WmxTMlVHNjRKY0lpNVVIbWRXcFdsdXhnekE4N3I1QzhqYmlENHdmZmFHSzBhd0JnQU5sekJWUEVvcmFTLUtwRVEySHRHcEZnVmJReW51MU1qeUZ6OEFZb1FpTnNwTktydk52aDUxbG5WQXVn?oc=5",
+   "source": "G1",
+   "published": "2026-12-08T08:00:01+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo em Palmas hoje: veja como fica o clima nesta terça-feira",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOREtDQTVHdEtmRWVnQU9SQVpvYjR0NWpKYldxQXQ5eVNZeHhzallHOWptMGlFcHM5YVRMZEdoOFlKSnZGUFM2a3NyTnNGV0ozUmpWNWRBUngwdElKV01sQXoxcEtaNG5ON0hTbGRDNm9TOF94V0N1VU1jUWhpVUY2VG4tSVQzNUxvLU9NQU50eERONm5wcGl1bjRKd0VTMEtyOFN4YV8xQlBadEhkYjBOVzhUdXVveko5TmYtTlpTRjdxTXEzMDQ2dlJXUFJtT0NVQTNjdHI1UU9Qc2g3OF9CeTAwbEF0YTk4ZG1TSWpFTllyWEVFQW81ZGhIZzBmeVVC?oc=5",
+   "source": "Terra",
+   "published": "2026-12-08T07:51:00+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo em Belém hoje: veja como fica o clima nesta terça-feira",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTVU4amo5eDlDR3NPcFJOaWY2b1oyWWYwQ0c0VTQzcXk1a3pWUFlFSXNKSjRlZEJqdkROT044UzhFSnVENkJPTTVwb0NhSktaZ010UjA0anZOY2wyalYtay1XejdpYUpPUHBoZ3RnZUZuR0hXdnR6Uy12LWpjLWZYUF9aa3FsTFl4dHR6TWtkU0xITGNFT25VanRoMUlVU1ZqUVk0TnF1cHN4V3kwdWIzZU5EQ2Ryc1BzdUpGYXZhTWtkTk40VHBHVkhKOU1WWXM1QjZUZXBnb09jcFBBRlhRNnd5NjJYZWlaOXVJeVdtZV81RWNicWxvU3NJd1R1MGM?oc=5",
+   "source": "Terra",
+   "published": "2026-12-08T07:51:00+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo em Macapá hoje: veja como fica o clima nesta terça-feira",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOeGxhMXY2SF9PTE1UQ2NXR3JwUURXVDVYZEFjWmRZbTFUdEVfVUdJQzVjREdBMllPeDNGTzU5b3U4VjBsSVp3UlZFMjA0MFp0ZWJFS1QtX1dUMkVvR2R2OTNSQ0ZLVU1rd2k3VHBJcHc5UXdkS3Qtd3kxTmRHYThibXpCNG1nZ3ZwalF3dnlkNHo2TXZMaGdQUjE4R2ZrRFhnMEFRVDIzUmlVaS1ZYWtnVzJvZmhmcEF5WGJ1RmI1eWlwM2tqcUJSZU5XR0JieHk0ZkMwM0FrUGRzWTRIREJSYVh5cnMzVF85enJwN1lUZmVCdGp3N0cxT3Q3Rjh5c3J3?oc=5",
+   "source": "Terra",
+   "published": "2026-12-08T07:51:00+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo em Porto Velho hoje: veja como fica o clima nesta terça-feira",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNaG5lVV9lMFk4TXVCZ3JPYlBuczdzYXg1bjRrVGRTeHNmYUctLTdaM2QxY2JNUWFzeFhfbmFZeUdZTUJXWHBwY0YwR2I0VG5CLXVYeGpIRjhSUHN5TjZzOUs2TEZhRjM5d0lWTmZCSm9tN05yWmE4TnNmSUNKcWk5S0x3ZVh1X0s2c05HdmhlLVN4djlDa05maHlULUQ1dGtWMXd5dUx3M3FCa1RtMUtFdlB2cG54Ri1GOGl5Z1ByazhzaUVxbm9DcE5PdmNNZzRZV19rQ0F6dnBVSG1fVFIxMEtDc2cxcFlMS3p2ZEV5eU13b3pIOWZUSy1uemJfcGJpME1reUtOYw?oc=5",
+   "source": "Terra",
+   "published": "2026-12-08T07:51:00+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo em Rio Branco hoje: veja como fica o clima nesta terça-feira",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQNUNONE1kZl81SDZJdWs2emR2MjFPWkJ2Wm9STWxRc01adXJzVmR6MHh1RzNrOGt6WlgzOTRnWjZBVEtyd01JcTJ2VlpQUmJ4enM1czVLcGloc0F3TWtJSHJNcURWWkUxamRRd1RMTGVQLVZaWUp0a0ZsakJNNUx0Z2stM0JpMGtiYm9qSEhVbkh5b24yUHhtQWVQT3B0eFZ0VTVqRlFYNllBYlRrY3gyQWl5RDRGNXYxNVloQkN6NjRxRjFzZzUwUlhwTm9JMWZZREJoSmhqelotblhrOG9lMWxmY2tLb1NEZWxaZnVMU3hETGtVV0d4RHo3bkxfWU9KTk43LXp3?oc=5",
+   "source": "Terra",
+   "published": "2026-12-08T07:51:00+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo em São Luís hoje: veja como fica o clima nesta terça-feira",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOQlpSdjJoTkhMYnZTQVNkdGVGbTY0a1k5azkxQ1NhX0puNGJNcmY0MEFoSlR4OE9tT0JtTVVCQVlzSFlGQ2VoVGJwZEd3eUZEeEdzS3lJQmdoSkJ6NWVSeTJockJtVGQ3MWgxaV9tRkNRMzlycmQ5dkhFU3RlVERvMm16aWFsVF9PVk9xZEx3T2hNa1NrMWtfcHhaay0zSnVUaHY1d0hKX3M1OXNtbmtRNDI2TnBFZFppdklCRWo3bEI5bmFsQkZEUzR2dnI3SGxMWVhKcFVxVnRfX3RMS0xmV2w3MjFNUnFESVBWNmd1VWl1S3k0VXUydEo3S3J4S3VVY0lB?oc=5",
+   "source": "Terra",
+   "published": "2026-12-08T07:50:00+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo em João Pessoa hoje: veja como fica o clima nesta terça-feira",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNTEsxaFlSQUpIUlFMNUF3dWk0c0kyamVKdTNTMGdDaXBiRUt2bGYzbnU3ZmVZd05kVklkQzlfRFh4a0ozNFdyQUdpSElJelVMTWpFV2RRVTBXSWZfbHZ5N3Q0UFZBSUxUYnRtTS1IQ255NlRUcFlVemk2ZXJLYVFJNVdqM1hYOUxuOGFPSm5TeXJtdm1FUU1GQWNreUhqWXdJbzdzdnlPb1pxTTV0MDgxa0J3blZ4RXBlcE9teVZNaFpkTHpLbHcySTFGenVWSndFSjJsSWRINGV5NG11QmQzRlNoUDhEMjFiOW5KZ0otQ3ZDaThvbVBDNTNfN1NqU25mODZqcjMyVQ?oc=5",
+   "source": "Terra",
+   "published": "2026-12-08T07:50:00+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo em Teresina hoje: veja como fica o clima nesta terça-feira",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNaUN1bWhPQzRoTWpKQklialdZUmRjWXJwRWRDeTI1M2NnX05uN2xnVHF3dlppLWt1eDh3ZDF3UGFZd1JVZVp3ZVVzSHNYQ3N5NjU0VlJocENUUGZQcjNEU1dRbDVTRDBmUTNOVjB3MUxpY19QWGJVVkIwUnAxd29XYm9EMzc0Mnp5N0VJa2hjemNORHVLQXJxNC1OTkRjM2dXNHZQWlVMQjBpejNfeWhleXBnR2Y3V0tXbHNwcGRrZ253UFpTbUlBSGpFQkFPeVNGSVQ1SnlNdkJTYk4xTTRQMTJQaVpOcTJtMjM0LU1weXprMVJYRzVneGo5YjBiSG9kYmRV?oc=5",
+   "source": "Terra",
+   "published": "2026-12-08T07:50:00+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo em Natal hoje: veja como fica o clima nesta terça-feira",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPN0xCRmZ1RlhoaWFWN3dZX2pMalhMMmh1clRTZFRjODZ0ZFVqRkkyUmlIRjBqWlVkMTRhbi1XbE5Pa3pieU9MN2t2cXhpZnM5OUpfazVlaWlhN2NYcUFxQnZmT09yUFlpbmg3V0VNaGFPNVg0SnE3WnB2R1lrV25YdFI0Q3d3dVpnVFhSZTloeExTamEzZk9XRURZTm1QTTRDbkNJWnhPSE1xSFlqN01MVUk2d3ZsUVBPVWFQaV9ScUx0T3ZXTGRNSGtXaW9zbjJVMmZpblJBREljVFhqalpMclJudmNwb3U2bHV0U1V4eVBnVVV1VzgxLWw1eWFxVDg?oc=5",
+   "source": "Terra",
+   "published": "2026-12-08T07:50:00+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo em Fortaleza hoje: veja como fica o clima nesta terça-feira",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOOVk1M3RndVlIX09uMl9Wd1lFaUtXWWduc0JSYU5EcnFweFd3bFczaV9CYWRLalF0U044ZG9xZ0g5emc5QVJNY0kwTmNwZm96T3BEMllpajdINnlFeWM5eWVrMHhDN2E2bHNjODRLc01mbkl4MnpnUDMxVjI2M29Kc0tJQWhlTzE1SFczd2k4QVZ3VFVGNXZMZktBeW9FeTVvUEs3c2RHMDBjaERvVWtTM0hwSGthTzIzcnZEMEJpbF83eTdUaTZ3NE5odmFpSTExajRWZlJwemJNWEZjV2hsWm92MGhDV3hQQ2ZPZHpDeFFfV2paTjZjY3BGdjh5MVBWZDFXNw?oc=5",
+   "source": "Terra",
+   "published": "2026-12-08T07:50:00+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo em Vitória hoje: veja como fica o clima nesta terça-feira",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxONXh6RjV3WHByX2lOQ2Q3Wk5xTVVHOXNESkE4VGk1ZUFaVDhLWkVHeTg4TUJyTTFJcnBxdmdKVXJlVTBUSDZWejUzRV96V1o4WjBINVktNlVSRlVQY3o2dHFyOHBQa0dCUHZMN1V2VldBMnhtMUF3MHRGMVF1Q1FTcjBRZDhuVGttUTNzMlpvbzl2azhiN3Zhak45Sk8tNUdHLWx5Tm1XdDl5SmFRWmJZdDRPOTluZm5Xbks4bjh5eVNVLXMyWDg5NFpSem85V21aR2I4U0FsTTNqaW1nQW5zUW0ydVg2NXhielJCU29ZZXpCZlZTbXBGWUVSQjBfZmJTeHc?oc=5",
+   "source": "Terra",
+   "published": "2026-12-08T07:47:00+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo em Recife hoje: veja como fica o clima nesta terça-feira",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNWm1jOXgtMWFVTElGOVZneVVUemQ4SWZSODRxcVg2bGZkZWExU0s3Z0ViSEZ6bGJPSlh0QTJZNlI4eml0aVhOMkFieXZBcHVULUZBd3FJV2NielgySUo2T2xXMXY5TGNqeW9HZkFYN2pocmRQQ3RSWTNHRUJiejdqSUFHcjh1REtEbWhzM2J0QVRYMkFKd1JVVy1GdTlLMkpWbENhSzNGR2lGcThtUU9tR1AtYXFqeUxlX1A3NEQ2dWoyY25MOXA4RzlKLWdBVGczTEJwZ29iWHZwXzF6OWkzamlMX0VXV3g1ck5TWHBWQlpDdVplNkVBS2NPQlF3OF9H?oc=5",
+   "source": "Terra",
+   "published": "2026-12-08T07:47:00+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo em Cuiabá hoje: veja como fica o clima nesta terça-feira",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQM0tXbVV6Zmh4bUw0dFNETGNYLUU0cDhGQ1FHZmx3aWw1WU9oMGJSVWc2bTh0RFZfS1dZcFJ3VGVJd1liWXlHWFdETU94b0VqbkstMW1TVTZtOGU1V2R3YTdwckp5MVRhZjZGMTZma2MzUWp0MXdTOTZtUXN5XzNmVlNTU3dCTGZEeWlacmJJVmVsdjU4MlpLTTh3dUVDY09YbVR4NkNWdV95UUMzRnk0V2MtZXdqYWJoN1hBV2l5NU5RU0VRd1lXTGtQOEQ5eG1KS0NtbDdCWlFYLVZ6RVI0MmxhRWlEek4walBVLU9NeHFMN2lpcG1tZGZ6MnBnMDBa?oc=5",
+   "source": "Terra",
+   "published": "2026-12-08T07:46:00+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo em São Paulo hoje: veja como fica o clima nesta terça-feira",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUzVxS1NLTG1sdENSMkl6SnJBNVFEZTEwUXRvWjh5ZUlQVnF3VlYzNDg1V0dXNTRfaVVkaDdvZmJNa18wVmVxT3BuU29qN2tVLVdnb0FPUy1reGFoRmlfd1lDbENWNURSZk5rLVpfZlk5MlQ4cmF5R3dCbTFfcmRKekFhR20tQk5Ld2RrZUlqT2owT1Q4MUk4dGlURy1WLWQ1QkdJT0Q1VFhYdFNRb005SGJtSHlhNG1GaldxcnZMQjdRZzVJaEpRWjhrMENhbG9jRXRKTnhIa0hTX0c0RjhKNVFzVTVaTGRJS2RsX1lNS2xHVkdxZURxaVB0WS1sYXV2OVdzcg?oc=5",
+   "source": "Terra",
+   "published": "2026-12-08T07:46:00+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Weather Forecast: Cold and quiet morning gives way to a partly sunny Tuesday",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSnA2TS00NEVmdl82ZHBLeXJqRWc0QTZ4THpCWkw1clVfS0R3eGU2bGJmeklqZ3ZWNFdveWszUjQ0bGFkT3UzaVU3MnJISTBZcnpUUzJSRzdVMTY5Y0N4SW5WTk1oTHpoaS1qWS1CbGRWem9zMDdtR1dSUHBGZ1lIeEFXNUtqR2wzS0lkbjRfaWpIajdWOXl6VDJGVFl1Mk0xWjNhZU9Cc3hBLTRLak1ScVZEekxJT181azlzTmFPdjk?oc=5",
+   "source": "Finger Lakes Daily News",
+   "published": "2026-12-08T10:46:35+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "Colder air sweeps across Hudson Valley with calmer winds before rain chances return",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRFRkWUVBeHdJS1RISzBycEgyN1pMUnhBX0UyQlpTNnhTb2Faci1LN3Q3SUVYRnFWUzdlY0VDQlNWVk85VmNCYlVTZGljSXM4dThsRlJSN25RRWRBS2N0My1DRVk0US1LOUNqZExSMGYwTHBveVFKVjNRNC1ibGJJc19lenRsQmZLcUhGQl9NeHNieHZsTG14bTNjSzA3Q2IweTdIclQzQTdiblAzSGEw?oc=5",
+   "source": "News12 | Westchester",
+   "published": "2026-12-08T10:45:31+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "West Hills Weather Forecast: Sunny Tuesday, High of 46°F",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMUN0WWdKYkxWeXpaSzN6bXpuWDdvMWlHTlZ6dlFfUkkzSGdWa3kyUTN2ZUVoclZhbWJqdm5uSW9uS1UxVjY4ZVZzZDcwZzh3dVk2eUlnellWbEJWb09UUG1ySnpwajZyNmZvYTYtR0Z6cjJ4dXlRUURiR1p0RDRBaWZKSWJaRWlxMXZTWE1kTXJQeGVKYWJibndWc2dTaXdVU1F1eVVNeWxQUWtoUmUxdURB?oc=5",
+   "source": "West Hills Gazette",
+   "published": "2026-12-08T10:40:04+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "Piedmont Triad temperatures are substantially cooler | Late week rain chance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeEpPcFJYM3Rvc2oxTGlfdmJVSXFSeDhTNmhFUkQyc2UtVkFvNmxGd0d0NEFGc1NsVllMSF9Ub0VTNURkWlJGNnhBbG1iMHRKUTRSN1ItSnZ6OXdwcmxpOHZ2NDBOcHlsWjFja0JiVHVQVmRteS1IZnpWUmNnVHkzWFNyWUdsMTB0NDZOOW9DZGU0TkF3bXZCNQ?oc=5",
+   "source": "WXII",
+   "published": "2026-12-08T10:38:00+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "Sunny days in the Philadelphia area before a potential coastal storm, NEXT Weather Alert Monday",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdzkxZGdPNXh6Vlk5Vl9vZ2ZrS1lEdjhreG1JS21oRzJJSFQ2bjFEcG9EdHNpd2RaQ2NDUGJRaXRuMXdrRkZyMW9LQ2RVM3l0Sk9HLTZoSGtFeEpVNXF6VW93dXNYeXdXdVJvU1VGQS1ndk92RXl3SzVCOGZTZTQ1a0laOXJyZDV1Y1E?oc=5",
    "source": "CBS News",
-   "published": "2026-12-07T22:23:00+00:00",
+   "published": "2026-12-08T10:32:33+00:00",
    "scope": "Mundo"
   },
   {
-   "title": "WPRI 12 Weather Forecast 12/7/26",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZHlldFFTRVJ3eE05MjVlbkVjNEFKOXFVa3c2Q1g5c0hOQlNMWmFydzluQzk1M1dxNGM1TElERUlKMm1GNWNUbl9sOHlQMHg0Q1JHLWl5OHloZkNxZTY3UnBJQ3UzZkZtUnRrYVNRSi1vVTRyY2tEQUZ6V183aVVyd3JB?oc=5",
+   "title": "December 8th Weather Forecast",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xeXV2Tk9IeUdoYmZTOTBKY1RFTXAwSnFLUXoyQzFiWms1NksySE1ZeTloV0dhTHhKY0U0ZllidVpfNWxHRUZNZkl6OEo1ODZQOWx2eWg3ZWFlYVdPd0o3OE12Wk9ZdDA0b21HX0NRNXc4bE91NzhR?oc=5",
+   "source": "KBTX News 3",
+   "published": "2026-12-08T10:32:00+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "What to Wear Forecast: Cold Start",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUWNNZDVqdFNLdzFib3FZRVpqZkRnVk5yQm5ZM2hyN1ZDZnUzVVZVaDFRVUhfT0ZOYjdFQmw3dUIzNnhva2pmaUlyWkdMZkpNcVE5dFFJN3RmUzFyNW5qeVdCbmFFaEs2YmJCaTV1dGstdE5SUW1EdWg1RFlQT1ZpZG9rNW1iT3JycnE4aVlNOG56VTQ?oc=5",
+   "source": "KOCO",
+   "published": "2026-12-08T10:31:41+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "Foggy Start, Warm Afternoon Tuesday",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZWktWGlJRVJKMjlHVVhyNy05Q2l1bjNtOGYwZi1hVG4tN1ZHSGF0Q0lXVGJTOVY1QnZtdHBkSkhQeXlnc1ZYbnJrdTdvVk8wdDBUWEw4bjV0Wks3TmV2T3I0TjlWa1dTY0VsUWV6cWZobEVoUWRNbUdHMXFJTVFodm9JSVBwYm9qUm43T1NQOUYteHEtazloSjRpRQ?oc=5",
+   "source": "Gulf Coast News and Weather",
+   "published": "2026-12-08T10:30:00+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "Today's 5AM Forecast",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIdEN1N1lyUWpRN2N6UktxaGJhYVJ1dndRMjJ6LVdGRkFSaXFCUWxNeUNXVGlMdjgxUUFNXzZ0RUh0NHNOTHBUX3BUWE5SQ0FtcTNSUVRsMmM2b2xLcUN6NGJCakhnWXljWm51bmJyVDFqSlVrUVExbg?oc=5",
+   "source": "WMTW",
+   "published": "2026-12-08T10:23:00+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "Sunny and quiet weather Tuesday, fog develops Tuesday night | Dec. 8, 2026 - WISH-TV",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdW5XVV9BQmFCNjE1UnlZLUdIMy05RXA1SmtidHE3TV80Unc2eDRkbG9hNnFWaExaT3ZVOW03aGxmaW5zS1Izc1JtMm9WTFlVa2hmVmlXRzFKRXdiU3FWRHMwYlFmQnZQUEtldlRJa0Y5Ty1GRnZaODVIRTZfNVlReVJpZHo1ZVJzQU4tT3U5WmhzYkZ4OUZTcEJ4MHdJQlBPT2pkYUFJT3dPUU9CRjlyMnNFMDk?oc=5",
+   "source": "WISH-TV",
+   "published": "2026-12-08T10:16:00+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "Three day weather forecast",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0OGZ2TDl2clBUU1I4MUl3SjdONy05dnZRbEl4ZURLTDNydTdzUVB1VEhQbnZtRWdFc1ctVHpPdk9oWTNoSjlhVGg5aW01NlpqSy12WTRKUDZCYkZudkVBLTZDLW03OV9QQ0FCSE01eHI?oc=5",
+   "source": "Hays Post",
+   "published": "2026-12-08T10:15:04+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "Forecast: Partly sunny, near 80, showers south",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSndCZWd6dEM1cFQzZ05kWVdncGVIOXl6QXFFWHIxV3g0Q2ZMQlMwY3pTbzBHOWp1Z1VPbEk3bmxQNFh5UnN5R1VxV3EwWXY4eDVSOGFMODU5ZnU2Y09LMVQ1ZHRBTWZvLUhIeHhLOFZUdUhNZDNURmFyUFJHR254TDJaLUU?oc=5",
+   "source": "Tampa Bay 28",
+   "published": "2026-12-08T10:05:01+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "Where's the snow? What Cape Cod's unusually warm weather means for Christmas",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZVNNSkp2T0syaGpyS0hkcGtaSUFNcjZ1V3QtaUFKNlFpNmpTVy1TYjk4MHJOOTlGUzBnMjV6MlZZd2NFSkdFM084N0RxaFlKMERhSEU4RWRXRjdWbVFBd1hpaVBES1l6X1BNWnBGMFN0U2RSWVZaem5Sb0pYSndjTTVudWdVNERRQThSNmVkaE54YVBSazlvcUR4a0h4TUhZNzFMcjRNNzZZSlRuUFc1TE1hcnQ?oc=5",
+   "source": "Cape Cod Times",
+   "published": "2026-12-08T10:04:00+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "Will the coastal storm hit Philadelphia this week? Mostly rain Thursday night, no snow in the city",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTV8xY0g5VVFXTnRKWlhPTFYyZ2w3YlNUVDJJMlR0cjNxV2VjM0RtY0dIYU1qWVZwWnVicU5ybDlaOTNCNGVfWEVJakp6YTJqVTBIbVNEc3gxZXpTeHEydEoza3EyRnRIV0RDNTZoQnMxM0NVZmZsRzEzQmZKLVRvWEtJRUo4SjJnX184YXpaTWhvUjNOMzJIT1hnalg4SXp2WF91VXU2T2dPWTh6RzVDdENBeXVOZkk?oc=5",
+   "source": "Nacionale",
+   "published": "2026-12-08T09:57:36+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "WPRI 12 Weather Forecast for 12/8/26: Much cooler, less windy today",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYzB2a0NKQlhLT3paM3E0X3ZsYTFmdGFNTjV6VXJfX19URTZnbERLT2gtZHdYX0FzemFSUEZZX1lxSTMzX0owZ3VnQTFGR1B3ZVYydlhWaXl6NTZLWWY5bVVsd0RpczRlMzl6NFZDZ1FadzJQZDBoTkJVRXE4cDRuY2Zn?oc=5",
    "source": "Yahoo",
-   "published": "2026-12-07T22:07:52+00:00",
+   "published": "2026-12-08T09:56:32+00:00",
    "scope": "Mundo"
   },
   {
-   "title": "Last-Minute Picks, Closing Odds & Weather Forecast for Cowboys vs Seahawks",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU1E4V21BQnNtTGNQN0xFTVg3YjJnTFdvUzhJeEJKSkxzUi1RWTNCdkE4YTJWbk9zS1ZfNHVQVHVqekduRjVJUUVCcVJtN244Zk40VzJJVTZMM1FsMzJsbnAyMDd2YU9zc0VXRy1VUVZ3LXVuOVhLVm9NMVRhVGV5dHFsWGhNWDNJdks1Zi1pNTdTZmg4d0JsVExiTkZLQXIyZ0lELUJiSXRBMGZtT1dzRFpRN3A0Zw?oc=5",
-   "source": "Sports Betting Dime",
-   "published": "2026-12-07T22:05:00+00:00",
+   "title": "DC Forecast | Nights near freezing, seasonal days into mid-week",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQU0RRek56XzRtQkV1emNUMUhaOV9MSFlKeTJGQzF5WExHRnlSWjc1S0RDZV9mLVV1TXZxNlktUk9kT3hUeVdFMXZXTkI1dzRVUTc0Skt6OFJIbUs5bHBfSWJVeFNDQXppY1J6TUpTOTdaZWZCcE5BT3RXM0I3eGNyem5zcVF2LTlhXzJPQjRBanNFOUJEcE1jQjBub3JaTGRSdU01SU51emNlU2ZrQ01EbTU4SXhsaG1zSzdtVmVvcm12VU1NVzYzSmVyLTlfdkFtUl92LXFqYWp3azNMaGdXSA?oc=5",
+   "source": "WUSA9",
+   "published": "2026-12-08T09:45:00+00:00",
    "scope": "Mundo"
   },
   {
-   "title": "How weather played a role on the Pearl Harbor attack",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaHkzNC1HSm9lYnpGdmxYWXhxVy16M19DN1A3aEx3ZTZLSGVLU082ZXoxTjhvQnV1TzdjWGxxNmlSaDhsb0duMGZGOXJuNXczSnphbjR0VURrd3d2bkhUTkdORHFkZWxDUzE1OWFMSUNySGFUZEhnWU1ZXzViQkxBQ19YR2RxWVHSAZsBQVVfeXFMUEM2U1ZoNkpVdnZEd2hZOERRWi1wZWdTd2w1ekZFOUtEclBQa2I0VzlZRll2UHhRVnU5QkR6aTVQcDZkU3huN25jVGJnMDItbjRPODdHdnhEUFRyV3RGRUJnbERXVGFmMjZjamR6LThDQVZrdW9rOUhYNFlUUlRjLTdPRG1vWW9HQkk4dFVmcXVpVzBjR0FKMmdiODA?oc=5",
-   "source": "FOX 8 Local First",
-   "published": "2026-12-07T21:57:00+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "Iowa Storm Chasing Network Hires Meteorologist Jason Parkin",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YTHlBMS1OQU5FdlRHSnhPYUZKc09EUTlxakhRQmM3NjdzUGxWcmYyRkVzVzZtNWR0SEtNRXE2bGdmaVIzWnNyMmppS1d2YS0zdUpQVEtyTHp5aG9k?oc=5",
-   "source": "IowaWeather.com",
-   "published": "2026-12-07T21:48:21+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "Arkansas Storm Team Forecast: Tracking Our Next Chance For Rainfall",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdzREVi1kLS10dzBHWHBHLUlRWEpqZzROX29uLWJIbFpLWlNNOHZ5Q1hYMDA3cUx6ZlVZeXdOWE40UG1DYlh5YzF5akRzNmhTdG1Xb0R5Z2RBSzJiX25DX3lpUEJ2T2pETjNQZENDNDFDQWtXQTVIQ01LM1Nfd1FYejJmWmJtZ3dMaVNxY01TN290Z2lzdlV6bjZNdjk?oc=5",
-   "source": "KARK",
-   "published": "2026-12-07T21:41:36+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "ABC-7 Storm Track Weather - Cooler, Dry Weather Expected Across the Borderland This Week",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTFJDQXNUTWtEaXFkSktIOXlpeXdKWEpyS0FGc3NuMjdiaDYzT1U1cDFFLWJlcWFPSjJDNFdRbWNSRzJJbTM0b29SVnVobk9TLTdnZDVhR2hYd3FEN3FvVWYyWmFKb2t4ZU0tQ2llQjFTY3BtQ3dNVDhSZE9FNWhrUHdJbWFaeUxrNlE2RldvNmxXbEhKdFZsQUhpeEp3MUF0cnRRSU9sekpEelpqOWE1MlppRWhtdUlvdnROSGljOA?oc=5",
-   "source": "KVIA",
-   "published": "2026-12-07T21:36:42+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "69News Weather Forecast Video 12-07-2026",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTDBhck1jNkgxTE1aVUtsckZMTFNUdDBhVE1LNFFla0d3RUc0RWlSYmptcm45Z2k5emZvTHFXS0JXaFpXZHZZRFNaYVNLS3RJcDhkLUxjTHBIUFFiWjh1cjdqSEFGWDY3WThWZ3AtUTJwdzFpZWNPb0JGMUROakRmdUtsajFqTXFwdWZCQlZBTGV3Q0FNb0Z0NC04WUF5bTU4bVpzQmM4X0hDeXBjQldmLXJwMm5EUjl2MEJOalAzZDRVdi1DOXhhMmVEcUk?oc=5",
-   "source": "WFMZ.com",
-   "published": "2026-12-07T21:32:40+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "Wind storm prompts state of emergency in Harrietstown and North Elba",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRG9sMnZJZUE1MmR6X0g5cmUzTmRud1BLRXlVNHVmNkhWUkxSOGJSUWRFc2lodDVPaDdQc19xQWowTG9tMTJ4bjYyUmlWcDZEcGx5UmFGcVNtQjB3emNtWWZfQUl1RmxmNGdYdVJpa3ptSmdHMGlFZG9JWXJiWEpvWFdDUU9pNW5UeWxrVkozVDdCalFjcFF6amo0MnFWZU9EaE9PU0tEcFJfZW1rS1RGaVBIdWtndmRORExiRGtEbF9pRGdfYkpNc2F6d1pSUjQ?oc=5",
-   "source": "NCPR: North Country Public Radio",
-   "published": "2026-12-07T21:28:01+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "Metro Detroit weather forecast, Dec. 7, 2026 -- 4 p.m. Update",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbHJUYkFCRHYtZ0h2dFhZRjNpdnYteGZqSFh3VmJ5VmR0S2pWUWw4TnNuRGR2azZuT2tqVVJRZWU2VUxOYnpnMGxTYWIteHRfM2J5VlduVUkwVzBldlNwMHk5UF9TT1NpSUJjX3Z2OVpkWW13RER5c0xKck8yQjU4OEg5OHg3WndEX0tpcm43RUhHQzZ4LVFLVmVSYzJHdXhkZGQtbWMwcndoT3Fo?oc=5",
-   "source": "ClickOnDetroit | WDIV Local 4",
-   "published": "2026-12-07T21:26:56+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "Tonight's Forecast: Clear and cold tonight",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOblRlTE92UGhDdVg2UDMwZnVDMGdFR2tmNXllZ3RBS3NTbUNrelRhaU94Y3pNel9FdFJHNjQyclo0VFFsa2JoM1VOX2xtQTBHV2NxSkh4TFEweWlpenVDV3I1RF9XYVJPUUxTa1Jsc3FpcnpjZ01zQUhrOENzem9JbEZlc0t3dE5qcDRBVFhFYVU?oc=5",
+   "title": "Today's Forecast: A little warmer, but still breezy",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN1BFUDJhcGpObmRxY2x1Sjd5SHlNVVZqT2lyeWJWd1pveU1zZWNmUlluclk3b0FsQ0dUc00wQTVxc1dUa1BpRkptdXB0ODY0UEdCeE1Za3cwX20xNG05VHRZYzRKaDlfeDlvSXluWDdTb1lLeFlUamxtOE94MFBqbU8yZ0FUT2xSQW1MQTAtemVJbnZNcE1UaWwwRC1CSzBvc1E?oc=5",
    "source": "FOX 17 West Michigan News",
-   "published": "2026-12-07T21:21:03+00:00",
+   "published": "2026-12-08T09:41:05+00:00",
    "scope": "Mundo"
   },
   {
-   "title": "Severe threat lingers in South after Arkansas EF3 tornado",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVDBWZENKWVNBWkZXenlsbUZ1UldlZEFKcS1CSHVqUVZweEVvZlUwdkt5a1ZNcl9UMmc4WFhQLTE1cjBLV1pGdzdxS0xaS0RfZEVZd1E3bmJCUjhMZzhPZ2stOW13VVYxRTZkX2RKZ2p6dko2SU1DRkdQM3dkMF9Ielk5RGxTZ25Hb3VEZA?oc=5",
-   "source": "The Weather Channel",
-   "published": "2026-12-07T21:18:13+00:00",
+   "title": "First Alert Forecast: Chilly on Tuesday following potent cold front",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRzhmNFBJUHFudFhhT00xZUF0VnFyeVRPNEszYU02ODRrVjVCdmN6MS1Ubjdid0pTV3lNbzh3Y1BvVDBBbWxNaEVyM2toaEhIWHZ1QmUybnlQMmdSU1VPamMxX0pHeDJIT0dhd1lmY1JrM05zYU85cFE5X3VZTkhUdnJWLU9EX3RMcnZOSUxYTWhLZ1ZtSHF2NTN3UDhPYXFTTFphU2dZaw?oc=5",
+   "source": "WWBT",
+   "published": "2026-12-08T09:38:00+00:00",
    "scope": "Mundo"
   },
   {
-   "title": "N.J. weather: Strong winds rattle state as temps drop. Forecasters tracking possible coastal storm.",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNV1I2UWllYnNUYTJiQWsyQUttZmozdzdPck1qTTQ3R3FXVk8wU1hLQlhMQ2xBVkt1bENOT3E0bW5ibTB0NTIwTG9JZ2ZfWFVTdExGc1lnUDNDdEUyN013Mk9sOTIyOEFrNHZzUHdfMWdGUDk3U2N1QjRjZE1EMHMzb184dU9IUEI5TjFOVlB2dWtVWlpieUZuMUttQ210aUpDZVRaeVJ3NHhIYnlxRVlpeUw1RnlQTWJEaFdoT2ZFbk00RlZ0SXhpcHI0eW1UMms?oc=5",
-   "source": "NJ.com",
-   "published": "2026-12-07T21:01:00+00:00",
+   "title": "Mid-South Forecast: Seasonable mid-week; weekend shower chances",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaFpXMWNOajAtVC1zRXFnWWJfTTYyOWZuclN5dExfeF9WRFZ5ZW03Q1FEdWd5WFlVVnBTdGNfOHVIN05lZmxiSG1MOThtQjU4aUNBbG4wNU1Ub2hvTmNxYWNxVTA1NDBkVUd5UU1tQW5PVUJSX21TZEhrV0pZdlFDY18xTEthX245aDhTNWNpaC1XMjNUdkFoQjliaEFfVGxvSHlZ0gG3AUFVX3lxTFBiVEhwZnA4N1U1OTk4Y25SZDFVTFVQR084X0xFRzhabGxLWmYtTkc3YzRfNkdyTk1falo1OUU4RTZVajJ4ekQ5bVNZRU1VT2xXZmZrbE00NGNjTGpWT3R6eXY1S1M3S2hucHM0MFlmX1laSEpKUTdzTTM0eWQ2LUVsVXhxM1YweExSdjlKaHVVZGtQMm9lazc3d2x5bS1aMzZ0anNWTVRsWWl6aDBZdW41Q2pmT0pvbw?oc=5",
+   "source": "Action News 5",
+   "published": "2026-12-08T09:13:00+00:00",
    "scope": "Mundo"
   },
   {
-   "title": "Kentucky weather tomorrow: Sunny but temperatures plunge",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSmpncW5mSFFiZXdzOU5PeWVuai1Nd0txQkduUnhwcjNVUHBuak9NUWxvbFNPTTVSYzFMekh4dUFZb2ItTU93UWM5V1dPV0dYTVc3MExPSFV0NGctNk1NREFwV3JfVFZOWGp5LXdUYi05bU9sMG1mWW5nQXZIM1NTUUl0VDlRM2poX0NXcG5sbVNwVE5tYkJvTUkzMNIBoAFBVV95cUxOX1ZrUjRxN3M0U19yTTdCX1VNVEIwM1RJTW5VcmU2cnpfOHNJcE0xY2VIN01RLS1MLTlKOEo3Sk5iU055NWh1ZlNLMnV5MklYbjc2V25FR0hWdFBPMDNTVk1XME1pSTJXWjNDamNIT1JZSUZZaWJsWVJtLUIzWW5pQVc3VWdjeWlLY2JoS2F4NDNRMm01aFFxUWQ4Q3ptRmoz?oc=5",
-   "source": "FOX 56 News",
-   "published": "2026-12-07T20:53:13+00:00",
+   "title": "Weather Now: Much Cooler, Less Windy Today",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vWktOYjlKRjBYMFVvQlg1YnNmOUtSRkpSR2xzSGE1LVZ6RVRRT2R3SV81akV0VTVyU0dOQXM4UmxoRWFQX0lvdTVtLWNSaFpnYVgyR2xWaTlRamhLQXYxYkxrWnVvR2lrQUZLblNB0gFzQVVfeXFMTUVLMk9pR0dFbE5UT2dmRjlXemItMzFSTDF1VlRPYzlWNjF3d3FpLVFIXzJGM01oNkpPeC1fbzlBMWJEQkRjbERRcTdBZGZPU1QxQXlMUldPOEZDQmhuUHktMTRvdG12T0NqYm1ELVpqQ3Brcw?oc=5",
+   "source": "WPRI.com",
+   "published": "2026-12-08T09:08:29+00:00",
    "scope": "Mundo"
   },
   {
-   "title": "First Alert Weather",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9NdFdNbXFGSWxkeEZSV2VRajZzVVpHc0RGUmt6ZlF2STJjaE1tb09CUE5CYkpYNndmQzlqMGZrQUhwN0Q1NEpNOXNraXZoYmdGUUpBUw?oc=5",
-   "source": "WIFR",
-   "published": "2026-12-07T20:26:45+00:00",
+   "title": "DC Weather: Sunshine Tuesday with highs near 50 as temperatures cool down",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZE12ZDhEMDAzTUZGczhHSUpQTzg1YUdwamx3LTJsc0dDR2JKRnBfd2xnejRmd2EzYlNTUDdsOGd3Z09fWll3NndncjVxeC1oM3d4M2NaS2RmX05JWDhYSTRXeWtVb05zTnBmLVVOcnBCQXpCTnhOY2U0MWxROFJVdVlqb3JWUmJlZXF4TDZtb0FDSXZ3bWhWT3ZUbXZWM3BNcEZrbFc2NTRFdzBOVk9rS2RBaEtrRlRLQ3prcGI5M1RaRWgzbm44dXN0eDNZQTRONEs0WXl2TWVoVXQwbTVoRnoxaw?oc=5",
+   "source": "WJLA",
+   "published": "2026-12-08T09:03:14+00:00",
    "scope": "Mundo"
   },
   {
-   "title": "Wind Advisory brings 50 mph gusts as cold air moves into the Philadelphia region",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZldxUEZ2QXhBTGZ2X1BVczdORHo4bmQ4UVpVQ2l4ZG9DYTVjcEs3dUZzRTlKaDVMdjJUQ2pfZHFibVBNSXhKWHAwVlR5RHlSamFQckhXVi0xVVRKaUY4NGlpYXktTG9UNXQ4MllQWjAyQThEYm5IMlZ0YzdsX0prUHdOYWRnZW1ZcW1Rc0IzLXlFRFhuemVGVm5Cc3lHdkpkU196NFBYcVl3dlY1SFY5TTJTMmxHZFVNZE5HLUN6SnpYdldzZUVRc1J4TXZhTjhCTmYwbU8xTDRmaU01dEHSAeYBQVVfeXFMTmpUOTA5UWwzRFFTSGctZjRBZkV3SWQwNmEzS203NEY2VnVnZV9PaFZMZTRZZUludXVRT19zRlM2T3BMVlQxM0o2SUFTdmNSUWxjZFR1NlRta3ZzS0NyNzJ1RGJCYko1TV85ekFSRWZWdUZtdDdCRDdvWlhtZXgtcDlVY1FJbURPWF9SWGZJRHBxZDNmMzVCSGp4WWhKRktzOXd6b2hIbWk1LU1Rd1ZnV01EMExDRVhublUzbU5vMGd4WU1VaERfZGljdXFLVkJHdzNfOTk5WlBQRG5sMG9sVk5ubW9POXc?oc=5",
-   "source": "NBC10 Philadelphia",
-   "published": "2026-12-07T20:22:50+00:00",
+   "title": "North Idaho 14-day weather forecast",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53eWYyY3hOZGp3cS1mcmtFdWtUODgxVndQcVY4TjQtbllZdWxNVFA1N2RSd1BleHYtQTJJTFJwOFRCSklVeWxhV2kzWUhUemdPWTRaWWs2bVd5ZEk5U3B2aTZQUk92NUUtaHpETGV0UGUzWkwxRTFObzNsakZ6ajQ?oc=5",
+   "source": "Coeur d'Alene Press",
+   "published": "2026-12-08T09:02:28+00:00",
    "scope": "Mundo"
   },
   {
-   "title": "Weather",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91aWwxcC0zNGw0RHBFaU1CUlVmajZJSW9YN3Rwb2F5QktGVW5JUzNIZnZzUlpGcXhIUHVJc2tqUkxpZlVFWVJkUzJPc3p6ZjVaTHpZQQ?oc=5",
-   "source": "KATC",
-   "published": "2026-12-07T20:06:44+00:00",
+   "title": "Maui Surf Forecast for December 08, 2026",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94N3A4ZVRINE5OeXY4NXZfZ3lka1dyOFpZejN0N2JScXpGUEJUZ2ZkVFRxUlJpMmNuY2ZDS1NQMEVNaHBSWVZMS1VrNVlqdHIyX2ZHeTFvWTNydXRjWWVsQTBSTENRYW9yOEtva0RpUEdtT1JpdVgtQ2ZJTQ?oc=5",
+   "source": "Maui Now",
+   "published": "2026-12-08T08:00:11+00:00",
    "scope": "Mundo"
   },
   {
-   "title": "Harsh Weather Calms Down Enough to Assess Future Storm Concerns Ahead - News Channel 3-12",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ0xaZk1NRnhHTTBKUVpQVXJPLXBwbDM1YWVQM1FXUWpsX3pFSWdyYl9TOTZRZGs4OWxWZlhvemp4dWpvUHFnVnNBNXJsWlIzbE1DUEJJZ2xkS2lOcHUyWC1EaW9QRHhMVDF6WHRJdWdTOElNdGhVM1ZiTlp2ekMxMG1pRU41c3dpWUdGbk4tbEw4SWlCa2E1djR5b3RnamdwMkVsS1NFZVJkNXdWWi1ETjNqd3g5Zw?oc=5",
-   "source": "News Channel 3-12",
-   "published": "2026-12-07T20:04:36+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "Drier weather returns, breezy winds stick around",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWjBNMGl0NGJ3TmNXY1VsQThfVVdEcW11WlRtSUFac0tOM1RNUHFiYTdFcmk5YnBRQ3M0c0hEcUZPWEdHRmFXa09hYWN2WHNBc1R3V3NMNGw1dG1CTFl0Zy1uTE0xOEduM2FNMFRHUmhac2lyWGI1ZjBkNjJOdXpLTW1vZ21kUk3SAZsBQVVfeXFMTkY5Vi1nVHN2cDhBZmktR3JudjVQWDF1US1IY01ueU1YX1RUdnZjVVVuV3dYcXMwSUxERGJxVkdRZVp1d1oxaXMxSlBzWXJKRHJhYVQ1eTlwV1RvMGNDUkZISGJpdGwwcTdRMmNuSFUzcm5oMFdxM0pVZDNEdEVBbzN1b2ZEZWUtS3Bhd3ZnUFRYX2RJMUJIRDJ6U0U?oc=5",
-   "source": "WBAY",
-   "published": "2026-12-07T19:56:00+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "St. Louis forecast: Dry weather returns after a soggy weekend",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSFlibWVPdHlwV1dxMzlWSHVqRWZMUDFybDlBZkhBbDhDcEVIRzBWSjBPNFZBS2RaMUhGbmtuWF9OcXd3QkFPVml6Tmt6OU9NQ0VPbTZUZkk1eDFTYzVMbzY2eGlfZXByZHVkVXhuOFQwTF9VcV9Hb2dIdVdzZnNfV3NPLU5nZlBmUWtfbG5ZOFp0MnN5dURoR2JoLUMzdkVQeXpHdEk5UGVIc190ZVM0ZUQ4LV9FZjdOM1c0T0dydnF3UEFQcUNJTHpOb0pmNmtRSUs4YWR5RHVWWUU?oc=5",
-   "source": "KSDK",
-   "published": "2026-12-07T19:44:16+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "Oklahoma storm damage tracker: Dec. 5-6 tornadoes and damage reports",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYjBzQThPS2ktSkdQODZmTlV0ZmxJV2FIZUViOUYtUWI5VFR0Mmk5Wi1KTVg2UzJYamlVS2gtc3lVWF9Ba1Ixd3Fta0JVR2xtTENPQ3dsQnM4Wi05S1lSeEtyMDN5TzhHM1ZRaGhyYmhNdkJubzg0QUlycm1qR29HV1JBbw?oc=5",
-   "source": "News On 6",
-   "published": "2026-12-07T19:06:06+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "First Alert Afternoon Forecast: Dec. 7",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DTWdqRzMwRHY1eExUUGtLNkMwWkV6R2ZPdERTQndZVXVfVmdtbVZ0QXFuMFlDVEdBMVo4T2dxVG43NEdqdHN6bjhKbFpseS01LVJ0VjdSZFo1b2dEMU81SnJBQ0JZV0lDWUY2MlFUUjRMZzZ3Qk1CRy1wdkE?oc=5",
-   "source": "ABC11 News",
-   "published": "2026-12-07T19:00:08+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "Days of severe weather leave destruction across the south",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObjlQZTdyUk4wTUhGNWVRXzNiUkRzMkpiREpON0pYTk00YnZ4c3VqV1BUbk1yOWVMNlFmb3RBNGRGeGwyRkJnX3ZZVlMyU0xKU0tzU1A3dnVRaWdWcGNYNDV4azVfbjA0bFN1ZEFOWWJvdG5LbUZGQkJ3a041eXQ5Z0hwci1uZU1JSmV2YUg5S051dnhvdGZwRUZ0dFBBbEtON3NrZ19uQlBRR3cyS0xUVlJhM0xnZVE?oc=5",
-   "source": "Spectrum News",
-   "published": "2026-12-07T19:00:00+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "When will it snow in NYC, NJ? What NOAA's December forecast shows",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNd0NRRjUxWU5NcWlxalFPSWNpZVFkVEdZNzBBTTlOV1ZTYXBfeFpwUWZ4Rm5fOHZMY3dxVFVKbEZ4SEZNcnhDWTZKeG0zU3hoVWdEREplZVh5MWJDRVB4Szgta0d4dS02cndsRVlnaFVzOXJ6MlBPS2NTRUJHdWZiZ2RuRmdhVW5uQmROX3JIUHZBSkJRNWJyX0sxSm5hby16WjFSTzR0eHJra3NVcEQyd1pNSk9aUQ?oc=5",
-   "source": "Bergen Record",
-   "published": "2026-12-07T18:55:00+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes south",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPM3Y4UkZVVDdOSV9SVWFwaUEzbFgtOTE4Mm9ES3ZQS0k0cUIzaXRUUHBRbWNqcjEtSjJuOW9ldS1Jb1czRGZCcDR6ZUdmQUdTNjYzY0tJNk5heXdscFlxRU81N2ZzZnhZTk1OUC04dHY5ZWJqRlpLV09xSkFKX0tvbEx3alJnZ3c3WlQ1TkFzNFRSVjZiY1pBOU9XcHcyeEdoU25CNHFSRGRqVEd4Wl9sQzNsTTd1LTNCQXkzbWxXdw?oc=5",
-   "source": "NBC News",
-   "published": "2026-12-07T18:52:09+00:00",
+   "title": "Snow Before You Go: Ski Resort Snow Forecast",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CNkpRRHlsSENSTHZia05oNGQtaGx5SlZ4cG03OHNHZDRtanZrY2xxT2IwOWpDVkVrbVh1bkhtVUYyYldWTzBGakFhdVdPci1HRmt1RXJqSkoxWmtFd3Bz?oc=5",
+   "source": "OnTheSnow.com",
+   "published": "2026-12-08T07:48:38+00:00",
    "scope": "Mundo"
   },
   {
    "title": "The Atlantic hurricane season runs from June 1st through November 30th.",
    "link": "https://www.nhc.noaa.gov/",
    "source": "NOAA NHC (Atlântico)",
-   "published": "2026-12-07T21:16:35+00:00",
+   "published": "2026-12-08T10:50:08+00:00",
    "scope": "Tempestades"
   }
  ]
